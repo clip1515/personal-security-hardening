@@ -58,7 +58,6 @@ These checks are point-in-time observations, not proof of anonymity or protectio
 
 - [Apple Platform Security](https://support.apple.com/guide/security/welcome/web)
 - [Apple macOS User Guide](https://support.apple.com/guide/mac-help/welcome/mac)
-- [NordVPN Support](https://support.nordvpn.com/)
 - [IP leak testing](https://ipleak.net/)
 
 No personal IP addresses, network names, credentials, or device identifiers are included in this repository.
